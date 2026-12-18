@@ -16,4 +16,9 @@ VALUES
 
 INSERT INTO cards (set_id, name, card_number, rarity)
 VALUES 
-	((SELECT set_id FROM sets WHERE set_code = 'base1' AND language_code = 'de'), 'TestPokemon','4','Common');
+	((SELECT set_id FROM sets WHERE set_code = 'base1' AND language_code = 'de'), 'TestPokemon','4','Common')
+on conflict (set_id, card_number) do nothing;
+
+select count(*) from sets
+
+select * from cards;
