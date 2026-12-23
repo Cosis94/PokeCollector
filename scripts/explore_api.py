@@ -1,6 +1,8 @@
 import requests
 
-url = "https://api.tcgdex.net/v2/de/sets/base1"
+#url = "https://api.tcgdex.net/v2/de/sets/base1"
+url = "https://api.tcgdex.net/v2/de/cards/base1-3"
+#url = "https://api.tcgdex.net/v2/de/cards/sv03.5-092"
 #url = "https://api.tcgdex.net/v2/de/sets"
 #url = "https://api.tcgdex.net/v2/de/sets/30th"
 #url = "https://api.tcgdex.net/v2/de/sets/does-not-exist"
